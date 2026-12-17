@@ -72,6 +72,11 @@ public class DriveSubsystem extends SubsystemBase {
             m_rearLeft.getPosition(),
             m_rearRight.getPosition()
         });
+    System.out.printf("AG:%.2f AD:%.2f RG:%.2f RD:%.2f%n",
+      m_frontLeft.getPosition().angle.getRadians(),
+      m_frontRight.getPosition().angle.getRadians(),
+      m_rearLeft.getPosition().angle.getRadians(),
+      m_rearRight.getPosition().angle.getRadians());
   }
 
   /**
